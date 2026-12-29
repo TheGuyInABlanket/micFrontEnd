@@ -794,7 +794,8 @@ export default function App() {
             ipaddress: mic.ipaddress,
             actors: mic.actors,
             details: detailsContent,
-            previousStatus: previousStatus
+            previousStatus: previousStatus,
+            curactor: mic.curactor
           }
           updated[row][col] = value;
         }
