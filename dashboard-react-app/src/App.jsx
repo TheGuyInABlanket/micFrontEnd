@@ -164,7 +164,7 @@ function GridCell({
           padding: 8,
         }}
       >
-        <div style={{ fontWeight: "bold" }}>Mic #{value?.micnumber}</div>
+        <div style={{ fontWeight: "bold" }}>Mic #{value?.micnumber} {value?.curactor}</div>
       </div>
 
       {/* Middle section: left/right split */}
